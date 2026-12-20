@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102d26">
+  <meta name="description" content="Anda sedang dialihkan ke website resmi MA Nurul Hidayah Majalangu.">
+  <title>Mengalihkan ke Website Resmi MA Nurul Hidayah Majalangu</title>
+  <style>
+    :root {
+      --green: #102d26;
+      --green-2: #194638;
+      --gold: #d8b875;
+      --cream: #f7f5ef;
+      --muted: #aebdb5;
+    }
+    * { box-sizing: border-box; }
+    html, body { min-height: 100%; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 28px 18px;
+      color: var(--cream);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(216,184,117,.16), transparent 42%),
+        radial-gradient(ellipse at 100% 100%, rgba(64,119,91,.22), transparent 38%),
+        linear-gradient(145deg, #0b211c, var(--green) 55%, #0b241e);
+      overflow: hidden;
+    }
+    body::before, body::after {
+      content: "";
+      position: fixed;
+      width: 390px; height: 390px;
+      border: 1px solid rgba(216,184,117,.13);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    body::before { top: -245px; left: -160px; }
+    body::after { right: -240px; bottom: -260px; width: 520px; height: 520px; }
+    .wrap { width: min(100%, 560px); position: relative; z-index: 1; }
+    .card {
+      text-align: center;
+      padding: clamp(30px, 7vw, 62px) clamp(22px, 6vw, 54px);
+      border: 1px solid rgba(226,213,180,.2);
+      border-radius: 28px;
+      background: linear-gradient(160deg, rgba(255,255,255,.075), rgba(255,255,255,.025));
+      box-shadow: 0 30px 90px rgba(0,0,0,.24);
+      backdrop-filter: blur(14px);
+      animation: rise .8s cubic-bezier(.2,.8,.2,1) both;
+    }
+    .crest {
+      width: 76px; height: 76px; margin: 0 auto 25px;
+      display: grid; place-items: center;
+      border: 1px solid rgba(216,184,117,.65);
+      border-radius: 24px;
+      color: var(--gold);
+      background: rgba(216,184,117,.08);
+      box-shadow: 0 0 0 8px rgba(216,184,117,.035);
+    }
+    .crest svg { width: 39px; height: 39px; }
+    .eyebrow {
+      color: var(--gold); font-size: 11px; font-weight: 700;
+      letter-spacing: .22em; text-transform: uppercase;
+    }
+    h1 {
+      margin: 13px 0 12px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 500; line-height: 1.12;
+      font-size: clamp(29px, 6vw, 43px);
+      letter-spacing: -.035em;
+    }
+    .desc {
+      max-width: 390px; margin: 0 auto;
+      color: #c4d0ca; font-size: 15px; line-height: 1.75;
+    }
+    .destination {
+      display: flex; align-items: center; justify-content: center; gap: 10px;
+      margin: 30px auto 24px; padding: 13px 17px;
+      width: fit-content; max-width: 100%;
+      border: 1px solid rgba(216,184,117,.28);
+      border-radius: 999px; background: rgba(5,20,16,.24);
+      color: #f1e5c9; font-size: 14px; font-weight: 650;
+      overflow-wrap: anywhere;
+    }
+    .destination svg { width: 16px; height: 16px; color: var(--gold); flex: 0 0 auto; }
+    .progress {
+      height: 3px; width: 100%; margin: 0 auto 12px;
+      border-radius: 99px; overflow: hidden; background: rgba(255,255,255,.13);
+    }
+    .bar {
+      height: 100%; width: 0%; border-radius: inherit;
+      background: linear-gradient(90deg, #b99450, #f0d99e);
+      animation: load 4s linear forwards;
+    }
+    .status { color: var(--muted); font-size: 12px; letter-spacing: .025em; }
+    .actions { margin-top: 27px; }
+    .button {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      min-height: 48px; padding: 0 23px;
+      border-radius: 999px; background: var(--gold); color: #172b22;
+      text-decoration: none; font-size: 14px; font-weight: 750;
+      transition: transform .2s ease, background .2s ease, box-shadow .2s ease;
+      box-shadow: 0 8px 25px rgba(216,184,117,.15);
+    }
+    .button:hover { transform: translateY(-2px); background: #ead09a; box-shadow: 0 12px 30px rgba(216,184,117,.22); }
+    .button svg { width: 17px; height: 17px; }
+    footer { margin-top: 25px; color: rgba(202,216,207,.55); font-size: 11px; letter-spacing: .06em; }
+    @keyframes load { to { width: 100%; } }
+    @keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card" aria-labelledby="title">
+      <div class="crest" aria-hidden="true">
+        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M24 5.5 39 11v11.2c0 9.4-6.1 16.2-15 20.3C15.1 38.4 9 31.6 9 22.2V11L24 5.5Z" stroke="currentColor" stroke-width="1.7"/>
+          <path d="M16 18.5h16M18.5 18.5v11.8M29.5 18.5v11.8M16 30.3h16M21 14.5h6M24 14.5v15.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="m19 34 5 2.5 5-2.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="eyebrow">MA Nurul Hidayah Majalangu</div>
+      <h1 id="title">Redirect</h1>
+      <p class="desc">Anda akan diarahkan menuju Website Resmi MA Nurul Hidayah Majalangu.</p>
+
+      <div class="destination">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 3h7v7M21 3l-10 10M19 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        manurhidma.sch.id
+      </div>
+
+      <div class="progress" aria-hidden="true"><div class="bar"></div></div>
+      <div class="status" id="status" aria-live="polite">Menghubungkan ke website · 4 detik</div>
+
+      <div class="actions">
+        <a class="button" href="https://manurhidma.sch.id/">
+          Kunjungi Website Resmi
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+      <footer>Kreatif - Inovatif</footer>
+    </section>
+  </main>
+  <script>
+    (() => {
+      const target = "https://manurhidma.sch.id/";
+      let remaining = 4;
+      const status = document.getElementById("status");
+      const timer = setInterval(() => {
+        remaining -= 1;
+        if (remaining > 0) {
+          status.textContent = `Menghubungkan ke website resmi · ${remaining} detik`;
+        } else {
+          clearInterval(timer);
+          status.textContent = "Membuka website resmi…";
+          window.location.replace(target);
+        }
+      }, 1000);
+    })();
+  </script>
+  <noscript>
+    <meta http-equiv="refresh" content="4;url=https://manurhidma.sch.id/">
+  </noscript>
+</body>
+</html>
